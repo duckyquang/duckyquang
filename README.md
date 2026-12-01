@@ -40,7 +40,7 @@ Hey! I'm **Quang Bui** (most call me **Buno**). I work at the intersection of **
 
 ### Focus Areas
 
-- **Theoretical ML** — model design, training, evaluation, mechinterp, XAI
+- **Evaluation Science** — evals, benchmarks, etc.
 - **AI4Science** — applications of AI/ML into healthcare, biology, physics, and math
 - **Product** — opensourcing tools that people would want to use but are stopped by a paywall
 
